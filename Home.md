@@ -1,9 +1,9 @@
-[🔎 | Analyseren](https://github.com/TimOosterveer/buurtcampus_oost/wiki/1.-Analyseren)
+[🔎 | Analyseren]()
 
-[✏ | Ontwerpen](https://github.com/TimOosterveer/buurtcampus_oost/wiki/2.-Ontwerpen)
+[✏ | Ontwerpen]()
 
-[🛠 | Bouwen](https://github.com/TimOosterveer/buurtcampus_oost/wiki/3.-Bouwen)
+[🛠 | Bouwen]()
 
-[📥 | Integreren](https://github.com/TimOosterveer/buurtcampus_oost/wiki/4.-Integreren)
+[📥 | Integreren]()
 
-[🧩 | Testen](https://github.com/TimOosterveer/buurtcampus_oost/wiki/5.-Testen)
+[🧩 | Testen]()
