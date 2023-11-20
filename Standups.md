@@ -1,9 +1,8 @@
-
-## maandag 20/11
+# Maandag 20/11
 
 tim:
 
-milan:
+milan: 
 
 joelle:
 
