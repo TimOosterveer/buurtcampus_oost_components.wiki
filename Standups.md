@@ -5,3 +5,5 @@
 * Verwacht ik obstakels, en kan het team me daarbij helpen?
 
 ### Maandag 20/11
+
+We hebben net een standup gehad en alle componenten opgeschreven en besproken wat we gaan doen met het design, Milan maakt een redesign van het huidige ontwerp zodat alles op een line zit. Woensdag zitten we met elkaar om de componenten te verdelen.
