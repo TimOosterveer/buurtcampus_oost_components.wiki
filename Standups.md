@@ -1,11 +1,7 @@
-# Maandag 20/11
+## Structuur van de standups
+* Wat heb ik bereikt sinds de vorige daily standup?
+* Hoe ver zijn we?
+* Wat ga ik vandaag bereiken?
+* Verwacht ik obstakels, en kan het team me daarbij helpen?
 
-tim:
-
-milan: 
-
-joelle:
-
-badr:
-
-youssra:
+### Maandag 20/11
