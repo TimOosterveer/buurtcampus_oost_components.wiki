@@ -11,3 +11,10 @@ We hebben net een standup gehad en alle componenten opgeschreven en besproken wa
 ### Woensdag 22/11
 
 We hebben vandaag de teamcanvas opnieuw ingevuld en de taakverdeling gedaan.
+
+### 27-11 
+
+- Badr wacht op een design van Milan, deze heeft Milan vandaag af.
+- Youssra vandaag kaartjes af en het grootste deel van het overzicht klaar, werkt aan google maps contact pagina.
+- Tim bijna klaar met workshops page, dinsdag helemaal af en dan anderen helpen.
+- Milan gaat vandaag header en footer inladen en het design afmaken voor Badr.
