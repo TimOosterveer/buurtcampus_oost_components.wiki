@@ -2,7 +2,7 @@
 
 [✏ | Ontwerpen](https://github.com/TimOosterveer/buurtcampus_oost_components/wiki/2.-Ontwerpen)
 
-[🛠 | Bouwen]()
+[🛠 | Bouwen](https://github.com/TimOosterveer/buurtcampus_oost_components/wiki/3.-Bouwen)
 
 [📥 | Integreren]()
 
