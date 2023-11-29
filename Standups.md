@@ -21,3 +21,5 @@ We hebben vandaag de teamcanvas opnieuw ingevuld en de taakverdeling gedaan.
 
 ### 29-11 
 - Joelle: Milan heeft mij laatste feedback puntjes gegeven op mijn componenten op het gebied van design. Dit heb ik toegepast. 
+
+### 20-11
