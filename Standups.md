@@ -18,3 +18,6 @@ We hebben vandaag de teamcanvas opnieuw ingevuld en de taakverdeling gedaan.
 - Youssra vandaag kaartjes af en het grootste deel van het overzicht klaar, werkt aan google maps contact pagina.
 - Tim bijna klaar met workshops page, dinsdag helemaal af en dan anderen helpen.
 - Milan gaat vandaag header en footer inladen en het design afmaken voor Badr.
+
+### 29-11 
+- Joelle: Milan heeft mij laatste feedback puntjes gegeven op mijn componenten op het gebied van design. Dit heb ik toegepast. 
