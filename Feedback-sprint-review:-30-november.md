@@ -15,6 +15,7 @@ Algemeen:
 
 To do: 
 - Er moeten foto's komen van landscape en een staande view.
+- Er moeten iconen in de accordions bij beschrijvingen b.v landvanherkomst met een wereldbol icon.
 
 Live publicatie: 
 - Voor de lente 
