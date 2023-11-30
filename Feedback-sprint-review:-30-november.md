@@ -9,7 +9,7 @@ Algemeen:
 - Ziet er top uit! Strakke uitstraling, het speelse past goed bij de buurtcampus zonder dat het te druk word. Er is een goede balans gevonden 
   kwa layout, kleur en vibe.
 - Er zijn meerdere stekjes die nog toegevoegd kunnen worden aan de API.
-- Als mensen niks zelf geen stekjes kunnen toevoegen, heeft de plant identifier niet veel toevoeging voor de website. 
+- Als mensen zelf geen stekjes kunnen toevoegen, heeft de plant identifier niet veel toevoeging voor de website. 
 - Mariska ziet er zelf ook niet op te wachten dat bezoekers zelf stekjes kunnen toevoegen, vooral omdat er niet iemand is om dit te 
   moderaten. 
 
