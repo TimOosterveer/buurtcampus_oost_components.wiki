@@ -11,6 +11,8 @@
 
 ***
 
-[Standups](https://github.com/TimOosterveer/buurtcampus_oost_components/wiki/Standups)
-[Sprint Review](https://github.com/TimOosterveer/buurtcampus_oost_components/wiki/Feedback-sprint-review:-30-november-oplevering)
-[Kampvuur sessie](https://github.com/TimOosterveer/buurtcampus_oost_components/wiki/kampvuursessie-%F0%9F%94%A5)
+[⏳ | Standups](https://github.com/TimOosterveer/buurtcampus_oost_components/wiki/Standups)
+
+[📝 | Sprint Review](https://github.com/TimOosterveer/buurtcampus_oost_components/wiki/Feedback-sprint-review:-30-november-oplevering)
+
+[🔥 | Kampvuur sessie](https://github.com/TimOosterveer/buurtcampus_oost_components/wiki/kampvuursessie-%F0%9F%94%A5)
