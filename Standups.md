@@ -22,4 +22,5 @@ We hebben vandaag de teamcanvas opnieuw ingevuld en de taakverdeling gedaan.
 ### 29-11 
 - Joelle: Milan heeft mij laatste feedback puntjes gegeven op mijn componenten op het gebied van design. Dit heb ik toegepast. 
 
-### 20-11
+### 30-11
+Tijdens deze stand-up hebben we in kaart gebracht wat nog moet worden verbeterd en dit hebben we op onze projectbord gezet. Daarnaast hebben we taken opgesplitst voor kleine correcties die nog moeten worden uitgevoerd voor de oplevering.
