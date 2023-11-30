@@ -1,14 +1,13 @@
-## gezamenlijk tip en tops 
+# Gezamenlijk tip en tops 
 
-### Wat ging goed in de samenwerking
+## Wat ging goed in de samenwerking
 - scrum werken was fijn.
 - we waren meer een echte team dan vorige sprint.
 - tevreden opdrachtgever
 - website is inline met het design
 - we hebben elkaar goed geholpen.
 
-### Wat kan verbeterd worden in de samenwerking
-
+## Wat kan verbeterd worden in de samenwerking
 - Code standaarden bespreken voordat we beginnen.
 - De pushes moeten duidelijker beschreven worden.
 - We moeten hardere deadlines aanhouden zodat we niet te veel moeten fixen aan het eind en moeten haasten.
