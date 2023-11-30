@@ -12,15 +12,16 @@ We hebben net een standup gehad en alle componenten opgeschreven en besproken wa
 
 We hebben vandaag de teamcanvas opnieuw ingevuld en de taakverdeling gedaan.
 
-### 27-11 
+### 27/11 
 
 - Badr wacht op een design van Milan, deze heeft Milan vandaag af.
 - Youssra vandaag kaartjes af en het grootste deel van het overzicht klaar, werkt aan google maps contact pagina.
 - Tim bijna klaar met workshops page, dinsdag helemaal af en dan anderen helpen.
 - Milan gaat vandaag header en footer inladen en het design afmaken voor Badr.
 
-### 29-11 
+### 29/11 
 - Joelle: Milan heeft mij laatste feedback puntjes gegeven op mijn componenten op het gebied van design. Dit heb ik toegepast. 
+- Badr: Vandaag heb ik de detailpagina gebouwd. 
 
-### 30-11
+### 30/11
 Tijdens deze stand-up hebben we in kaart gebracht wat nog moet worden verbeterd en dit hebben we op onze projectbord gezet. Daarnaast hebben we taken opgesplitst voor kleine correcties die nog moeten worden uitgevoerd voor de oplevering.
