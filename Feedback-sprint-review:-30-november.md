@@ -15,3 +15,6 @@ Algemeen:
 
 To do: 
 - Er moeten foto's komen van landscape en een staande view.
+
+Live publicatie: 
+- Voor de lente 
