@@ -14,4 +14,4 @@ Algemeen:
   moderaten. 
 
 To do: 
-- Er moeten foto's komen van landscape een staande view.
+- Er moeten foto's komen van landscape en een staande view.
