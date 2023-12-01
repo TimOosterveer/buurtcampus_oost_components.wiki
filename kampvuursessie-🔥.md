@@ -18,4 +18,12 @@
 
 <img width="653" alt="image" src="https://github.com/TimOosterveer/buurtcampus_oost_components/assets/112857190/44fc00fd-1401-4ef9-812b-f9e4b8254370">
 
+***
+
+## Aantekeningen Kampvuursessie Tim
+
+<img width="45%" alt="image" src="https://github.com/TimOosterveer/buurtcampus_oost_components/assets/62908209/ff706547-571f-49f8-8cc7-45c316caaa12">
+
+<img width="45%" alt="image" src="https://github.com/TimOosterveer/buurtcampus_oost_components/assets/62908209/c3618b91-c0fb-4d6b-aa74-c04e0cbc22d0">
+
 
