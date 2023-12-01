@@ -14,6 +14,8 @@
 - Meer betrokkenheid met elkaar een meer actiefere houding tijdens standups en gezamenlijke momenten.
 - Eerder aan de bel trekken als je ergens vast loop.(vragen stellen)
 
+## Aantekeningen kampvuursessie Milan
+
 <img width="653" alt="image" src="https://github.com/TimOosterveer/buurtcampus_oost_components/assets/112857190/44fc00fd-1401-4ef9-812b-f9e4b8254370">
 
 
