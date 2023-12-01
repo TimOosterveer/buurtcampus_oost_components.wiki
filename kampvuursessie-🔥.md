@@ -13,3 +13,6 @@
 - We moeten hardere deadlines aanhouden zodat we niet te veel moeten fixen aan het eind en moeten haasten.
 - Meer betrokkenheid met elkaar een meer actiefere houding tijdens standups en gezamenlijke momenten.
 - Eerder aan de bel trekken als je ergens vast loop.(vragen stellen)
+
+<img width="538" alt="image" src="https://github.com/TimOosterveer/buurtcampus_oost_components/assets/112857190/5d678de9-bbde-42e1-880f-e95c8eadbca3">
+
