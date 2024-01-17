@@ -1,6 +1,6 @@
 Stekjes pagina:
 - Icoontjes toevoegen aan de kopjes over de beschrijving van het stekje, bezoekers van PlantSwap zijn soms laaggeletterd en iconen zien er 
-  ook gewoon leuk uit.
+  ook gewoon leuk uit. Wat voor iconen zijn er nodig: moeilijkheidsgraad, hoeveelheid zon, hoeveelheid water.
 
 Workshops pagina: 
 - Fijn dat die er is ingelaten, gaan er volgend jaar meer gebruik van maken. 
